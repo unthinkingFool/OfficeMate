@@ -1,0 +1,4 @@
+Build Logs
+.env
+.venv/
+__pycache__/
